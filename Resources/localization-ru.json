@@ -1,0 +1,31 @@
+{
+  "Active": "Сейчас действует повышенный сбор: +{day}% днём и +{night}% ночью для категории {name} ({description}).",
+
+  "Plants_Name": "$[Illusion] Растения",
+  "Plants_Description": "Волокно, Цветы, Грибы",
+  "Plants_Notification": "$[Illusion] Леса наполнены необычным ростом этой ночью. Вы соберёте больше растений и цветов, чем обычно.",
+
+  "Fish_Name": "$[LightFrost] Рыба",
+  "Fish_Description": "Все виды рыбы",
+  "Fish_Notification": "$[LightFrost] Воды полны активности. Рыбалка принесёт больший улов.",
+
+  "Remains_Name": "$[Blood] Останки",
+  "Remains_Description": "Кости, Шкуры, Жир мутанта и Шёлкопряд",
+  "Remains_Notification": "$[Blood] Твари выглядят беспокойными, их тела несут больше обычного. Охота даст дополнительные кости и шкуры.",
+
+  "Ores_Name": "$[Gold] Руды",
+  "Ores_Description": "Железо, Медь, Сера, Серебро",
+  "Ores_Notification": "$[Gold] Земные жилы богаты этой ночью. Добыча даст больше руды, чем обычно.",
+
+  "Crystals_Name": "$[Frost] Кристаллы",
+  "Crystals_Description": "Кварц, Корунд, Призрачный кристалл",
+  "Crystals_Notification": "$[Frost] Кристаллы излучают странную энергию. Сбор принесёт больше ресурсов.",
+
+  "Wood_Name": "$[Orange] Дерево",
+  "Wood_Description": "Все виды дерева",
+  "Wood_Notification": "$[Orange] Деревья податливы и легко падают. Заготовка древесины будет быстрее и выгоднее.",
+
+  "Stone_Name": "$[White] Камень",
+  "Stone_Description": "Камень, Глина",
+  "Stone_Notification": "$[White] Земля стала более хрупкой и легко разрушается. Вы соберёте больше камня и глины, чем обычно."
+}

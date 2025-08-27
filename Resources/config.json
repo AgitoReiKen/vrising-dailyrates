@@ -1,0 +1,120 @@
+﻿{
+  "Commands": {
+    "ActiveEvent": {
+      "Aliases": [
+        "rate",
+        "farm",
+        "gather",
+        "harvest"
+      ]
+    }
+  },
+  "Events": {
+    "Plants": {
+      "Rate": {
+        "Day": 1.0,
+        "Night": 0.5
+      },
+      "Items": [
+        "Item_Building_Plants_BloodRose_Seed",
+        "Item_Building_Plants_Cotton_Seed",
+        "Item_Building_Plants_FireBlossom_Seed",
+        "Item_Building_Plants_GhostShroom_Seed",
+        "Item_Building_Plants_HellsClarion_Seed",
+        "Item_Building_Plants_MourningLily_Seed", 
+        "Item_Building_Plants_SnowFlower_Seed", 
+        "Item_Building_Plants_Sunflower_Seed",
+        "Item_Building_Plants_Thistle_Seed",
+        "Item_Building_Plants_TrippyShroom_Seed",
+
+        "Item_Ingredient_Plant_BloodRose",
+        "Item_Ingredient_Plant_Cotton",
+        "Item_Ingredient_Plant_FireBlossom",
+        "Item_Ingredient_Plant_GhostShroom",
+        "Item_Ingredient_Plant_HellsClarion",
+        "Item_Ingredient_Plant_MourningLily",
+        "Item_Ingredient_Plant_PlantFiber",
+        "Item_Ingredient_Plant_SnowFlower",
+        "Item_Ingredient_Plant_Sunflower",
+        "Item_Ingredient_Plant_Thistle"
+      ]
+    },
+    "Remains": {
+      "Rate": {
+        "Day": 1.0,
+        "Night": 0.5
+      },
+      "Items": [
+        "Item_Ingredient_Bone",
+        "Item_Ingredient_RuggedHide",
+        "Item_Ingredient_MutantGrease",
+        "Item_Ingredient_ThickHide",
+        "Item_Ingredient_PristineHide",
+        "Item_Ingredient_BatHide",
+        "Item_Ingredient_Silkworm"
+      ]
+    },
+    "Fish": {
+      "Rate": {
+        "Day": 1.0,
+        "Night": 0.5
+      },
+      "Items": [
+        "Item_Ingredient_Fish_FatGoby_T01",
+        "Item_Ingredient_Fish_RainbowTrout_T01",
+        "Item_Ingredient_Fish_FierceStinger_T01",
+        "Item_Ingredient_Fish_TwilightSnapper_T02",
+        "Item_Ingredient_Fish_SageFish_T02",
+        "Item_Ingredient_Fish_BloodSnapper_T02",
+        "Item_Ingredient_Fish_SwampDweller_T03",
+        "Item_Ingredient_Fish_GoldenRiverBass_T03",
+        "Item_Ingredient_Fish_Corrupted_T03"
+      ]
+    },
+    "Crystals": {
+      "Rate": {
+        "Day": 1.0,
+        "Night": 0.5
+      },
+      "Items": [
+        "Item_Ingredient_Mineral_Quartz",
+        "Item_Ingredient_Emery",
+        "Item_Ingredient_Mineral_GhostCrystal"
+      ]
+    },
+    "Ores": {
+      "Rate": {
+        "Day": 1.0,
+        "Night": 0.5
+      },
+      "Items": [
+        "Item_Ingredient_Mineral_CopperOre",
+        "Item_Ingredient_Mineral_IronOre",
+        "Item_Ingredient_Mineral_SilverOre",
+        "Item_Ingredient_Mineral_Sulfur"
+      ]
+    },
+    "Wood": {
+      "Rate": {
+        "Day": 1.0,
+        "Night": 0.5
+      },
+      "Items": [
+        "Item_Ingredient_Wood_Standard",
+        "Item_Ingredient_Wood_Hallow",
+        "Item_Ingredient_Wood_Gloom",
+        "Item_Ingredient_Wood_CorruptedOak"
+      ]
+    },
+    "Stone": {
+      "Rate": {
+        "Day": 1.0,
+        "Night": 0.5
+      },
+      "Items": [
+        "Item_Ingredient_Stone", 
+        "Item_Ingredient_Clay"
+      ]
+    }
+  }
+}

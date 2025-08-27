@@ -1,0 +1,31 @@
+{
+  "Active": "Currently, there is increased rate +{day}% at day, +{night}% at night works towards {name} ({description}).",
+  
+  "Plants_Name": "$[Illusion] Plants",
+  "Plants_Description": "Fiber, Flowers, Mushrooms",
+  "Plants_Notification": "$[Illusion]The forests are brimming with unusual growth tonight. You’ll gather more plants and flowers than usual.",
+  
+  "Fish_Name": "$[LightFrost] Fish",
+  "Fish_Description": "All types of fish",
+  "Fish_Notification": "$[LightFrost] The waters are teeming with activity. Fishing will bring in a larger catch.",
+  
+  "Remains_Name": "$[Blood] Remains",
+  "Remains_Description": "Bone, Hides, Mutant Grease and Silkworm",
+  "Remains_Notification": "$[Blood] Creatures seem restless, their bodies carrying more than normal. Hunts will yield extra bones and hides.",
+  
+  "Ores_Name": "$[Gold] Ores",
+  "Ores_Description": "Iron, Copper, Sulfur, Silver",
+  "Ores_Notification": "$[Gold] The earth’s veins are rich tonight. Mining will provide more ore than usual.",
+    
+  "Crystals_Name": "$[Frost] Crystals",
+  "Crystals_Description": "Quartz, Emery, Ghost Crystal",
+  "Crystals_Notification": "$[Frost] Crystals are resonating with strange energy. Harvesting them will grant a greater yield.",
+  
+  "Wood_Name": "$[Orange] Wood",
+  "Wood_Description": "All types of wood",
+  "Wood_Notification": "$[Orange] The trees feel supple and ready to fall. Chopping wood will be faster and more rewarding.",
+  
+  "Stone_Name": "$[White] Stone",
+  "Stone_Description": "Stone, Clay",
+  "Stone_Notification": "$[White] The ground is brittle and easier to break. You’ll collect more stone and clay than normal."
+}
